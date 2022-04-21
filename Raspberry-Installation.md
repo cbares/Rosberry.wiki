@@ -7,7 +7,7 @@ Téléchargez l'image "Raspberry Pi OS (64-bit)" et installez la sur la carte SD
 Pour l'installation sur la carte SD, vous pouvez utiliser BalenaEtcher: <https://www.balena.io/etcher/> ou le rpi-imager
 
 
-#Configuration de l'image
+# Configuration de l'image
 
 Remontez la carte SD, vous devez avoir 2 partitions: `boot` et `rootfs`.
 
