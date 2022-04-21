@@ -14,7 +14,7 @@ Remontez la carte SD, vous devez avoir 2 partitions: `boot` et `rootfs`.
 Ajoutez les fichiers suivants sur la partition boot afin de rendre votre Raspberry accessible par ssh sur le réseau wifi:
 
 * `ssh`: créez un fichier qui porte ce nom sur la partition de boot (peut importe ce qu'il contient) pour lancer automatiquement le serveur SSH au démarrage.
-* `wpa_supplicant.conf`: 
+* `wpa_supplicant.conf` pour activer le wifi: 
 
 ```
 ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
@@ -26,6 +26,7 @@ network={
  psk="<Password for your wireless LAN>"
 }
 ```
+Le mot de passe peut être crypté en utilisant le logiciel `wpa_passphrase` sous linux. Plusieurs sections `network` peuvent être ajouté, un par point d'accès.
 
 Pour activer le port série sur connecteur GPIO, sur la partition boot, modifiez le fichier `config.txt` pour ajouter à la fin les lignes suivantes:
 
